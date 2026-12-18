@@ -107,16 +107,20 @@ const CollapsibleMenu = () => {
           title: 'ENTREE',
           items: [
             {
-              name: 'FILET MIGNON',
+              name: 'NEW YORK STRIP',
               description: 'Gorgonzola, roasted veggies, roasted potatoes.'
             },
             {
-              name: 'PORK CAZUELA',
-              description: 'Pork tenderloin, garbanzo beans, brava, veggies.'
+              name: 'CRAB CAKES',
+              description: 'Mashed potatoes, roasted veggies, remoulade.'
             },
             {
-              name: 'WILD KING SALMON',
-              description: 'Mashed potatoes, roasted veggies, gremolata.'
+              name: 'PORK CAZUELA',
+              description: 'Pork tenderloin, garbanzo beans, brava, veggies, gorgonzola.'
+            },
+            {
+              name: 'WILD HALIBUT',
+              description: 'Mashed potatoes, roasted veggies, roasted tomato sauce.'
             },
             {
               name: 'BACON WRAPPED SCALLOPS',
