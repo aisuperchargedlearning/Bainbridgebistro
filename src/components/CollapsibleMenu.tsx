@@ -83,10 +83,10 @@ const CollapsibleMenu = () => {
           items: [
             {
               name: 'LEMON CHICKEN LINGUINI',
-              description: 'Free range chicken, asparagus, tomatoes, onions, lemon mascarpone, pecorino.'
+              description: 'Free range chicken, carrots, snap peas, tomatoes, onions, lemon mascarpone, pecorino.'
             },
             {
-              name: 'RAGU DI AGNELLO',
+              name: 'BRAISED LAMB',
               description: 'Slow cooked New Zealand lamb, cacciatore sauce, saffron rice, roasted veggies, feta.'
             },
             {
@@ -95,11 +95,15 @@ const CollapsibleMenu = () => {
             },
             {
               name: 'LOBSTER RISOTTO',
-              description: 'Maine lobster tail, shrimp, asparagus, carrots, tomatoes, onions, creamy carnaroli rice, parmesan.'
+              description: 'Maine lobster tail, shrimp, snap peas, roasted corn, carrots, tomatoes, onions, creamy carnaroli rice, parmesan.'
             },
             {
-              name: 'SUMMER BOWL',
-              description: 'Bainbridge organic vegetables, wilted baby kale, farro, asparagus, tzatziki, feta.'
+              name: 'AUTUMN BOWL',
+              description: 'Bainbridge organic veggies, wilted baby kale, farro, tzatziki, feta.'
+            },
+            {
+              name: 'RICOTTA & KALE RAVIOLI',
+              description: 'Brown butter, fresh herbs, pecans.'
             }
           ]
         },
