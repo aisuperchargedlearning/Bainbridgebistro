@@ -58,7 +58,7 @@ const CollapsibleMenu = () => {
             },
             {
               name: 'HUMMUS',
-              description: 'Harissa, feta, cucumber, pita.'
+              description: 'Olive oil, feta, paprika, cucumber, pita.'
             },
             {
               name: 'GAMBAS AL AJILLO',
@@ -71,6 +71,10 @@ const CollapsibleMenu = () => {
             {
               name: 'CAULIFLOWER',
               description: 'Roasted cauliflower, lemon, paprika, almonds, romesco.'
+            },
+            {
+              name: 'BEEF SKEWERS',
+              description: 'Accompanied with mojo verde.'
             }
           ]
         },
